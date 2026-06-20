@@ -4,6 +4,7 @@
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 export FZF_DEFAULT_COMMAND='rg --files .'
+export EDITOR="nvim"
 
 export UID=$(id -u)
 export GID=$(id -g)
