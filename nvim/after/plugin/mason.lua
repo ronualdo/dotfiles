@@ -37,3 +37,9 @@ vim.api.nvim_create_autocmd('LspAttach', {
     map("i", "<C-h>", vim.lsp.buf.signature_help)
   end,
 })
+
+for server_name, config in pairs(servers) do
+  if not vim.tbl_isempty(config) then
+    vim.lsp.config(server_name, config)
+  end
+end
