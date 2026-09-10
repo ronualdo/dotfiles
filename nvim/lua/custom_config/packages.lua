@@ -77,9 +77,6 @@ luasnip = "L3MON4D3/LuaSnip"
 
 cmp_luasnip = "saadparwaiz1/cmp_luasnip"
 
--- repl plugin
-iron = "Vigemus/iron.nvim"
-
 require("lazy").setup({
   cmp,
   cmp_luasnip,
@@ -89,7 +86,6 @@ require("lazy").setup({
   dracula_ui,
   emmet,
   fugitive,
-  iron,
   lightline,
   lsp_config,
   luasnip,
