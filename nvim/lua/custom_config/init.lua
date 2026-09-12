@@ -23,6 +23,10 @@ vim.opt.hlsearch = false
 -- Setting relative numbers
 vim.opt.number = true
 
+-- changes pythong used by nvim so we isolate dependencies used
+-- by molten-nvim
+vim.g.python3_host_prog=vim.fn.expand("~/.virtualenvs/neovim/bin/python3")
+
 local numberToogle = vim.api.nvim_create_augroup('NumberToggle', {})
 local autocmd = vim.api.nvim_create_autocmd
 

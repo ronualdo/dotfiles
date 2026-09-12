@@ -77,6 +77,22 @@ luasnip = "L3MON4D3/LuaSnip"
 
 cmp_luasnip = "saadparwaiz1/cmp_luasnip"
 
+-- dependency for molten-nvim
+-- no `opts` here: setup() is called from after/plugin/image.lua
+image = "3rd/image.nvim"
+
+molten = {
+  "benlubas/molten-nvim",
+  version = "^1.0.0", -- use version <2.0.0 to avoid breaking changes
+  dependencies = { "3rd/image.nvim" },
+  build = ":UpdateRemotePlugins",
+  init = function()
+    -- these are examples, not defaults. Please see the readme
+    vim.g.molten_image_provider = "image.nvim"
+    vim.g.molten_output_win_max_height = 20
+  end,
+}
+
 require("lazy").setup({
   cmp,
   cmp_luasnip,
@@ -86,10 +102,12 @@ require("lazy").setup({
   dracula_ui,
   emmet,
   fugitive,
+  image,
   lightline,
   lsp_config,
   luasnip,
   mason,
+  molten,
   nvim_tree_sitter,
   nvim_tree_sitter_endwise,
   telescope,
