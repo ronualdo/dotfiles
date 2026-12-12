@@ -21,8 +21,6 @@ mason = "williamboman/mason.nvim"
 -- lsp integration/config
 lsp_config = "neovim/nvim-lspconfig"
 
-mason_lsp_config = "williamboman/mason-lspconfig.nvim"
-
 cmp_nvim = "hrsh7th/nvim-cmp"
 
 cmp_nvim_lsp = "hrsh7th/cmp-nvim-lsp"
@@ -42,12 +40,16 @@ dracula_ui = {"dracula/vim", name = "dracula" }
 -- Fuzzy finder
 telescope = {
   'nvim-telescope/telescope.nvim',
-  branch = '0.1.x',
-  dependencies = { 'nvim-lua/plenary.nvim' }
+  version = '*',
+  dependencies = {
+    'nvim-lua/plenary.nvim',
+    -- optional but recommended
+    { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' },
+  }
 }
 
 -- optional telescope dependency
-telescope_fzf_native = { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' }
+-- telescope_fzf_native = { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' }
 
 -- close end blocks for ruby
 nvim_tree_sitter_endwise = "RRethy/nvim-treesitter-endwise"
@@ -95,11 +97,9 @@ require("lazy").setup({
   lsp_config,
   luasnip,
   mason,
-  mason_lsp_config,
   nvim_tree_sitter,
   nvim_tree_sitter_endwise,
   telescope,
-  telescope_fzf_native,
   tmux_navigator,
   vim_slim,
   vim_test
