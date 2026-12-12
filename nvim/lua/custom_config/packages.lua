@@ -94,7 +94,12 @@ cmp_nvim_lsp = "hrsh7th/cmp-nvim-lsp"
 
 -- syntax parsing used to language highlight,
 -- folding, etc
-nvim_tree_sitter = {"nvim-treesitter/nvim-treesitter", run = ":TSUpdate"}
+nvim_tree_sitter = {
+  "nvim-treesitter/nvim-treesitter",
+  branch = "main",
+  lazy = false,
+  run = ":TSUpdate"
+}
 
 -- Color Theme
 dracula_ui = {"dracula/vim", name = "dracula" }
