@@ -126,7 +126,7 @@ source $ZSH/oh-my-zsh.sh
 fpath=(~/functions $fpath)
 autoload cdmux dclog tabmux dcrestart search_dockerhub fetch_tags_dockerhub fzbranch
 
-export PATH="$HOME/.cargo/bin:$PATH:$HOME/go/bin:${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$HOME/.local/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH:$HOME/go/bin:${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$HOME/.local/bini:/opt/nvim-linux-x86_64/bin:/opt/nvim-linux-x86_64/bin:$PATH"
 export DISABLE_DATABASE_ENVIRONMENT_CHECK=1 # rails database check
 
 export NVM_DIR="$HOME/.nvm"
