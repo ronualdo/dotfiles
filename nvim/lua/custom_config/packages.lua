@@ -48,9 +48,6 @@ telescope = {
   }
 }
 
--- optional telescope dependency
--- telescope_fzf_native = { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' }
-
 -- close end blocks for ruby
 nvim_tree_sitter_endwise = "RRethy/nvim-treesitter-endwise"
 
