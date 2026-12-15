@@ -13,6 +13,7 @@ local servers = {
   'solargraph',
   'rust_analyzer',
   'ts_ls',
+  'pylsp',
 }
 
 vim.lsp.enable(servers)
